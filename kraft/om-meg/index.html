@@ -10,20 +10,23 @@
   <meta property="og:description" content="Før jeg kunne hjelpe andre med å finne sin vei, måtte jeg finne min egen." />
   <meta property="og:url" content="https://phelixkraft.no/kraft/om-meg/" />
   <meta property="og:type" content="profile" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root{
-      --bg:#fbfafc;
-      --ink:#1c1820;
-      --muted:#6d6672;
-      --purple:#6f3cc3;
-      --purple-dark:#4f2597;
-      --green:#183f34;
-      --card:#ffffff;
-      --line:#e9e3ee;
-      --soft:#f2edf7;
+      --bg:#F7F4EC;
+      --ink:#1F2E22;
+      --muted:#5E6A5B;
+      --purple:#3F5B3A;
+      --purple-dark:#2C4430;
+      --green:#1F2E22;
+      --card:#FFFDF8;
+      --line:#E2DFD2;
+      --soft:#ECE8DC;
       --max:1120px;
       --radius:22px;
-      --shadow:0 18px 50px rgba(50, 30, 72, .08);
+      --shadow:0 18px 50px rgba(31, 46, 34, .08);
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
@@ -38,9 +41,9 @@
     .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
     nav{
       position:sticky;top:0;z-index:30;
-      background:rgba(251,250,252,.88);
+      background:rgba(247,244,236,.88);
       backdrop-filter:blur(16px);
-      border-bottom:1px solid rgba(233,227,238,.8);
+      border-bottom:1px solid rgba(226,223,210,.8);
     }
     .nav-inner{
       min-height:74px;
@@ -92,7 +95,7 @@
       border-radius:34px;
       background:
         radial-gradient(circle at 18% 18%, rgba(255,255,255,.24), transparent 28%),
-        linear-gradient(145deg, var(--purple-dark), #7b46c8 52%, var(--green));
+        linear-gradient(145deg, var(--purple-dark), #5C7A52 52%, var(--green));
       color:white;
       box-shadow:var(--shadow);
       padding:34px;
@@ -122,7 +125,7 @@
       border:1px solid var(--line);
       border-radius:var(--radius);
       padding:26px;
-      box-shadow:0 8px 30px rgba(50,30,72,.035);
+      box-shadow:0 8px 30px rgba(31,46,34,.035);
     }
     .card .num{font-size:.78rem;font-weight:900;color:var(--purple);letter-spacing:.1em}
     .card h3{font-size:1.25rem;margin:16px 0 10px;letter-spacing:-.02em}
@@ -141,7 +144,7 @@
     .about{
       background:var(--soft);border-radius:30px;padding:36px;
     }
-    .about p{color:#514a57;font-size:1.08rem}
+    .about p{color:#4A5446;font-size:1.08rem}
     .principles{
       display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;
     }
@@ -150,10 +153,10 @@
     }
     .principle strong{display:block;margin-bottom:5px}
     .contact{
-      background:#17131a;color:white;border-radius:34px;padding:42px;
+      background:#1F2E22;color:white;border-radius:34px;padding:42px;
       display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:end;
     }
-    .contact p{color:#cfc8d2;max-width:650px}
+    .contact p{color:#CDD3C6;max-width:650px}
     .contact .contact-links{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
     .contact .contact-links a{color:white;font-weight:800;border-bottom:1px solid rgba(255,255,255,.22)}
     .note{margin-top:22px;color:var(--muted);font-size:1.02rem}
@@ -168,7 +171,7 @@
     .menu-btn .bars{display:inline-block;width:16px;height:2px;background:currentColor;position:relative}
     .menu-btn .bars::before,.menu-btn .bars::after{content:"";position:absolute;left:0;width:16px;height:2px;background:currentColor}
     .menu-btn .bars::before{top:-5px}.menu-btn .bars::after{top:5px}
-    .scrim{position:fixed;inset:0;background:rgba(23,19,26,.45);opacity:0;pointer-events:none;transition:.2s;z-index:40}
+    .scrim{position:fixed;inset:0;background:rgba(31,46,34,.45);opacity:0;pointer-events:none;transition:.2s;z-index:40}
     .side-menu{
       position:fixed;top:0;right:0;height:100%;width:min(340px,86vw);
       background:var(--bg);z-index:50;padding:26px 26px 32px;
@@ -177,7 +180,7 @@
       display:flex;flex-direction:column;gap:6px;overflow-y:auto;
     }
     body.menu-open .scrim{opacity:1;pointer-events:auto}
-    body.menu-open .side-menu{transform:none;visibility:visible;box-shadow:-20px 0 60px rgba(50,30,72,.18)}
+    body.menu-open .side-menu{transform:none;visibility:visible;box-shadow:-20px 0 60px rgba(31,46,34,.18)}
     section,header{scroll-margin-top:80px}
     .brand strong{white-space:nowrap}
     .side-menu .close{align-self:flex-end;border:0;background:none;font-size:1.8rem;line-height:1;cursor:pointer;color:var(--muted)}
@@ -207,15 +210,15 @@
   <style>
     .price-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .price-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column}
-    .price-card.highlight{background:linear-gradient(145deg,var(--purple-dark),#7b46c8 60%,var(--green));color:#fff;border:0;box-shadow:var(--shadow)}
+    .price-card.highlight{background:linear-gradient(145deg,var(--purple-dark),#5C7A52 60%,var(--green));color:#fff;border:0;box-shadow:var(--shadow)}
     .price-card .tag{font-size:.74rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--purple)}
-    .price-card.highlight .tag{color:#e4d6ff}
+    .price-card.highlight .tag{color:#DCE3D2}
     .price-card h3{font-size:1.45rem;margin:12px 0 6px;letter-spacing:-.02em}
     .price-card .amount{font-size:2.2rem;font-weight:900;letter-spacing:-.04em;margin:6px 0 2px}
     .price-card .per{color:var(--muted);font-weight:700;font-size:.95rem}
-    .price-card.highlight .per{color:#e4d6ff}
+    .price-card.highlight .per{color:#DCE3D2}
     .price-card ul{margin:18px 0 0;padding-left:20px;color:var(--muted)}
-    .price-card.highlight ul{color:#f1eafc}
+    .price-card.highlight ul{color:#EEF1E6}
     .price-card li{margin:6px 0}
     .price-card .btn{margin-top:auto;align-self:flex-start}
     .price-card .cta{margin-top:24px}
@@ -234,10 +237,10 @@
   </style>
   <style>
     .story{max-width:760px}
-    .story p{font-size:1.14rem;color:#514a57;margin:0 0 18px}
+    .story p{font-size:1.14rem;color:#4A5446;margin:0 0 18px}
     .story p.lead-line{font-size:1.3rem;font-weight:800;color:var(--ink)}
     .photo{border-radius:30px;color:#fff;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:34px;
-      background:radial-gradient(circle at 22% 18%,rgba(255,255,255,.22),transparent 32%),linear-gradient(150deg,var(--purple-dark),#7b46c8 55%,var(--green));box-shadow:var(--shadow)}
+      background:radial-gradient(circle at 22% 18%,rgba(255,255,255,.22),transparent 32%),linear-gradient(150deg,var(--purple-dark),#5C7A52 55%,var(--green));box-shadow:var(--shadow)}
     .photo .small{font-weight:800;letter-spacing:.14em;font-size:.82rem;opacity:.85;text-transform:uppercase}
     .photo .mono{font-size:clamp(6rem,14vw,10rem);font-weight:900;line-height:.8;letter-spacing:-.06em;opacity:.95}
     .photo .tag{font-weight:700;opacity:.8}
@@ -252,11 +255,21 @@
     .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
     .col{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px}
     .col h3{margin:0 0 14px;font-size:1.3rem;color:var(--purple-dark)}
-    .col ul{margin:0;padding-left:20px;color:#514a57}
+    .col ul{margin:0;padding-left:20px;color:#4A5446}
     .col li{margin:8px 0;font-size:1.05rem}
     .hero.about-hero{grid-template-columns:1.2fr .8fr}
     .hero.about-hero h1{font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1;letter-spacing:-.04em}
     @media (max-width:900px){.cols{grid-template-columns:1fr}.quote-band{padding:34px 26px}.hero.about-hero{grid-template-columns:1fr;gap:34px}.photo.portrait{aspect-ratio:16/11;min-height:0}}
+  </style>
+  <style>
+    /* KRAFT: skog og grønt (Granskog #1F2E22, Mose #3F5B3A, Salvie #A9B89A, Lin #F2EEE4, Bark #7A5C3E) */
+    h1,h2,h3,.quote,.statement p,.brand strong,.about p.big{font-family:Fraunces,Georgia,"Times New Roman",serif}
+    h1{letter-spacing:-.03em;font-weight:600;line-height:.98}
+    h2{letter-spacing:-.02em;font-weight:600}
+    h3{font-weight:600}
+    h1 .accent{color:#7A5C3E;font-style:italic;font-weight:500}
+    .hero-card .quote,.statement p{font-weight:500;letter-spacing:-.02em}
+    .brand strong{letter-spacing:.02em}
   </style>
 </head>
 <body>
@@ -306,15 +319,15 @@
       </div>
       <div class="photo portrait art" aria-hidden="true"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2edf7"/><stop offset=".55" stop-color="#c9b4ec"/><stop offset="1" stop-color="#4f2597"/></linearGradient>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ECE8DC"/><stop offset=".55" stop-color="#A9B89A"/><stop offset="1" stop-color="#2C4430"/></linearGradient>
     <radialGradient id="glow1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="path1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fbfafc"/><stop offset="1" stop-color="#fbfafc" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="path1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F7F4EC"/><stop offset="1" stop-color="#F7F4EC" stop-opacity=".35"/></linearGradient>
   </defs>
   <rect width="400" height="500" fill="url(#bg1)"/>
   <circle cx="250" cy="175" r="120" fill="url(#glow1)"/>
-  <path d="M0 300 C 90 270, 160 290, 230 268 S 340 250, 400 262 L400 500 L0 500 Z" fill="#7b46c8" opacity=".55"/>
-  <path d="M0 345 C 110 320, 190 350, 280 322 S 360 305, 400 312 L400 500 L0 500 Z" fill="#6f3cc3" opacity=".8"/>
-  <path d="M0 400 C 120 380, 220 410, 300 385 S 370 372, 400 378 L400 500 L0 500 Z" fill="#183f34" opacity=".9"/>
+  <path d="M0 300 C 90 270, 160 290, 230 268 S 340 250, 400 262 L400 500 L0 500 Z" fill="#5C7A52" opacity=".55"/>
+  <path d="M0 345 C 110 320, 190 350, 280 322 S 360 305, 400 312 L400 500 L0 500 Z" fill="#3F5B3A" opacity=".8"/>
+  <path d="M0 400 C 120 380, 220 410, 300 385 S 370 372, 400 378 L400 500 L0 500 Z" fill="#1F2E22" opacity=".9"/>
   <path d="M120 500 C 150 440, 270 430, 225 380 S 200 320, 250 268" fill="none" stroke="url(#path1)" stroke-width="18" stroke-linecap="round"/>
 </svg></div>
     </div>
@@ -360,13 +373,13 @@
         <p>Men som et tilbud til mennesker som ønsker å utforske sine egne.</p>
         <div class="photo wide art" aria-hidden="true"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f2597"/><stop offset=".6" stop-color="#7b46c8"/><stop offset="1" stop-color="#183f34"/></linearGradient>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2C4430"/><stop offset=".6" stop-color="#5C7A52"/><stop offset="1" stop-color="#1F2E22"/></linearGradient>
   </defs>
   <rect width="800" height="450" fill="url(#bg2)"/>
   <path d="M-20 360 C 140 330, 220 200, 380 210 S 600 300, 820 120" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="6" stroke-linecap="round"/>
-  <path d="M-20 395 C 150 365, 230 240, 390 248 S 610 335, 820 160" fill="none" stroke="#c7b2ef" stroke-opacity=".75" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
+  <path d="M-20 395 C 150 365, 230 240, 390 248 S 610 335, 820 160" fill="none" stroke="#A9B89A" stroke-opacity=".75" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 18"/>
   <circle cx="380" cy="210" r="11" fill="#fff"/>
-  <circle cx="390" cy="248" r="11" fill="#c7b2ef"/>
+  <circle cx="390" cy="248" r="11" fill="#A9B89A"/>
 </svg></div>
       </div>
     </section>
@@ -445,7 +458,7 @@
       <div class="wrap">
         <div class="contact">
           <div>
-            <div class="section-kicker" style="color:#c7b2ef">Kontakt</div>
+            <div class="section-kicker" style="color:#A9B89A">Kontakt</div>
             <h2>Kanskje har vi noe å snakke om.</h2>
             <p>Du trenger ikke ha en ferdig plan eller vite nøyaktig hva du ønsker å forandre. Noen ganger begynner utvikling med en enkel samtale.</p>
             <p>Jeg tilbyr en gratis og uforpliktende bli-kjent-prat hvor vi kan utforske om coaching er riktig for deg.</p>
