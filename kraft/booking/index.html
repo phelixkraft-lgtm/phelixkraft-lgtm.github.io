@@ -283,6 +283,12 @@
     .done a{font-weight:700;border-bottom:1px solid var(--line)}
     #copy{margin:10px 0 14px;font-size:.92rem}
     @media (max-width:620px){.opts{grid-template-columns:1fr}}
+    .quick{display:flex;gap:18px;align-items:center;justify-content:space-between;background:#1F2E22;color:#F2EEE4;border-radius:22px;padding:22px 24px;margin:8px 0 14px}
+    .quick b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.25rem;font-weight:600}
+    .quick span{color:#A9B89A}
+    .quick .btn{background:#F2EEE4;color:#1F2E22;border-color:#F2EEE4;white-space:nowrap}
+    .or{color:var(--muted);margin:0 0 28px}
+    @media (max-width:620px){.quick{flex-direction:column;align-items:flex-start}}
   </style>
 </head>
 <body>
@@ -327,6 +333,15 @@
         <div class="section-kicker">KRAFT · Booking</div>
         <h1 style="font-size:clamp(2.4rem,6vw,4rem)">Book en samtale</h1>
         <p>Fyll inn skjemaet, så får du svar fra meg med forslag til tid, vanligvis innen ett døgn på hverdager. Du forplikter deg ikke til noe før vi har avtalt tidspunktet.</p>
+
+        <div class="quick">
+          <div>
+            <b>Gratis bli-kjent-prat? Velg en ledig tid selv.</b>
+            <span>30 minutter på telefon. Du får bekreftelse på e-post med en gang.</span>
+          </div>
+          <a class="btn" href="https://calendar.app.google/uwpxV4KAyZ5KGkrH6" target="_blank" rel="noopener">Velg ledig tid</a>
+        </div>
+        <p class="or">Vil du booke julepris, enkeltsamtale eller et forløp? Bruk skjemaet under.</p>
 
         <form id="booking" class="bk" novalidate>
           <fieldset>
