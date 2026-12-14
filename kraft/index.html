@@ -226,6 +226,27 @@
     .lead + .lead{margin-top:-14px}
     .about p.big{font-size:1.35rem;font-weight:800;color:var(--ink);letter-spacing:-.02em}
     @media (max-width:900px){.price-list,.steps,.grid.four{grid-template-columns:1fr}}
+    /* Julepris (kampanje t.o.m. 15.01.2027) */
+    .jule-strip{display:block;background:#1F2E22;color:#F2EEE4;text-align:center;font-weight:800;font-size:.95rem;padding:10px 18px}
+    .jule-strip:hover{background:#3F5B3A}
+    .jule{background:#1F2E22;color:#F2EEE4;border-radius:34px;padding:46px}
+    .jule .section-kicker{color:#A9B89A}
+    .jule h2{color:#F2EEE4}
+    .jule h2 em{font-style:italic;color:#d8b98f;font-weight:700}
+    .jule .section-intro{color:#d9dccf}
+    .jule-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:8px}
+    .jule-card{background:#F2EEE4;color:#1F2E22;border-radius:var(--radius);padding:28px;display:flex;flex-direction:column}
+    .jule-card .tag{font-size:.74rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#7A5C3E}
+    .jule-card h3{font-size:1.45rem;margin:10px 0 4px}
+    .jule-card .amount{font-size:2.4rem;font-weight:900;letter-spacing:-.04em;color:#1F2E22}
+    .jule-card .per{font-weight:700;color:#3F5B3A}
+    .jule-card p{color:#4a5446;margin:14px 0 20px}
+    .jule-card .btn{margin-top:auto;align-self:flex-start;background:#3F5B3A;border-color:#3F5B3A}
+    .jule-card .btn:hover{background:#1F2E22}
+    .jule .jule-fine{color:#c9cfbf;font-size:.95rem;margin-top:22px}
+    .jule .jule-fine strong{color:#F2EEE4}
+    @media (max-width:900px){.jule-cards{grid-template-columns:1fr}}
+    @media (max-width:620px){.jule{padding:26px}}
   </style>
 </head>
 <body>
@@ -238,6 +259,7 @@
     <a href="/#om">Om meg</a>
     <div class="group">Coaching</div>
     <a href="/kraft/" aria-current="page">KRAFT – personlig coaching</a>
+    <a href="/kraft/#julepris">🎄 Julepris på samtaler</a>
     <a href="/kraft/#priser">Priser coaching</a>
     <a href="/kraft/#tjenester">Hva vi jobber med</a>
     <a href="/kraft/om-meg/">Mennesket bak KRAFT</a>
@@ -262,6 +284,8 @@
   </nav>
 
 
+  <a class="jule-strip" href="#julepris">🎄 Julepris på samtaler: 50 min for 750 kr · 90 min for 1 000 kr · t.o.m. 15. januar</a>
+
   <header id="top">
     <div class="wrap hero">
       <div>
@@ -284,6 +308,35 @@
   </header>
 
   <main>
+    <section id="julepris" style="padding-bottom:0">
+      <div class="wrap">
+        <div class="jule">
+          <div class="section-kicker">Julepris · t.o.m. 15. januar 2027</div>
+          <h2>Jula er ikke magisk for alle. <em>Trenger du noen å snakke med?</em></h2>
+          <p class="section-intro">Desember kan være fylt av forventninger, travelhet, savn eller stillhet. Kanskje kjenner du på ensomhet, kanskje trenger du bare å tenke høyt med noen som lytter uten å dømme. Fram til 15. januar tilbyr jeg samtaler til julepris.</p>
+          <div class="jule-cards">
+            <article class="jule-card">
+              <div class="tag">Julesamtale</div>
+              <h3>En god prat</h3>
+              <div class="amount">750 kr</div>
+              <div class="per">50 minutter</div>
+              <p>Et rom for å lufte det som tynger, sortere tankene eller bare bli hørt. Vi tar det derfra du er.</p>
+              <a class="btn" href="mailto:phelix@phelixkraft.no?subject=Julepris%20%E2%80%93%2050%20min">Book 50 min</a>
+            </article>
+            <article class="jule-card">
+              <div class="tag">Julesamtale</div>
+              <h3>Den lange praten</h3>
+              <div class="amount">1 000 kr</div>
+              <div class="per">90 minutter</div>
+              <p>Mer tid til å gå i dybden, enten det handler om året som har vært, relasjoner eller veien videre.</p>
+              <a class="btn" href="mailto:phelix@phelixkraft.no?subject=Julepris%20%E2%80%93%2090%20min">Book 90 min</a>
+            </article>
+          </div>
+          <p class="jule-fine"><strong>Godt å vite:</strong> Juleprisen gjelder samtaler bestilt innen 15. januar 2027. Usikker? Start med en gratis bli-kjent-prat på 30 minutter. Coaching er samtaler, ikke behandling. Står du i en krise, ring Mental Helses hjelpetelefon på 116 123 (døgnåpen), eller 113 ved fare for liv. Priser inkludert mva. Ellers gjelder <a href="/kraft/vilkar/" style="color:#F2EEE4;border-bottom:1px solid #A9B89A">vilkårene</a> som for enkeltsamtale.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="tjenester">
       <div class="wrap">
         <div class="section-kicker">Hva vi jobber med</div>
@@ -423,7 +476,7 @@
             <a class="btn" style="border:0;margin-bottom:8px" href="mailto:phelix@phelixkraft.no?subject=Coaching%20%E2%80%93%20gratis%20prat">Book en gratis prat</a>
             <a href="mailto:phelix@phelixkraft.no?subject=Coaching%20%E2%80%93%20gratis%20prat">E-post: phelix@phelixkraft.no</a>
             <a href="tel:+4797717355">Mobil: 977 17 355</a>
-            <a href="https://www.instagram.com/workwithphelix/" target="_blank" rel="noopener">Instagram: @workwithphelix</a>
+            <a href="https://www.instagram.com/phelixkraft/" target="_blank" rel="noopener">Instagram: @phelixkraft</a>
           </div>
         </div>
       </div>
